@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mission Secrète</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🔐 LOGIN -->
+<div id="login">
+  <h1>🕵️ Mission Classifiée</h1>
+  <p>Accès réservé</p>
+  <input type="password" id="code" placeholder="Code secret">
+  <button onclick="checkCode()">Entrer</button>
+  <p id="error"></p>
+</div>
+
+<!-- 🎮 JEU -->
+<div id="game" style="display:none;">
+  <h1>✈️ Mission Envol</h1>
+  <p id="progression">Étape 1 / 5</p>
+
+  <p id="question"></p>
+
+  <input type="text" id="reponse" placeholder="Ta réponse...">
+  <button onclick="verifier()">Valider</button>
+
+  <p id="message"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
